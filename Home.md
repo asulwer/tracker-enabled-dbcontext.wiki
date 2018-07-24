@@ -1,1 +1,1 @@
-Coming soon!
+Third Common assembly is not longer needed as it is bundled with each associated assembly
