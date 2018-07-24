@@ -1,1 +1,1 @@
-Third Common assembly is not longer needed as it is bundled with each associated assembly
+TrackerEnabledDbContext.Core.Common.dll assembly was converted to a shared project is no longer a separate assembly. 
