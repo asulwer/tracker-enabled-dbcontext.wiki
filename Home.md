@@ -1,1 +1,1 @@
-TrackerEnabledDbContext.Core.Common.dll assembly was converted to a shared project is no longer a separate assembly. 
+TrackerEnabledDbContext.Core.Common.dll assembly was converted to a shared project is no longer a separate assembly.  Please remove it from your project
